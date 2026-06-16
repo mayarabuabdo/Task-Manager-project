@@ -1,0 +1,88 @@
+<form [formGroup]="form" >
+
+  
+ <div  class="formTitleClass">{{formTitle}}</div>
+
+  <div [ngClass]="isVerticalForm? 'verticalForm':'horizontalForm'">
+  <div *ngFor="let field of sortedFields" [ngSwitch]="field.type">
+
+    <mat-form-field *ngSwitchCase="'text'" class="inputField" appearance="outline">
+      <mat-label>{{ field.label }}</mat-label>
+      <input matInput [formControlName]="field.key" >
+    </mat-form-field>
+
+   
+    <mat-form-field *ngSwitchCase="'email'" class="inputField" appearance="outline">
+      <mat-label>{{ field.label }}</mat-label>
+      <input matInput type="email" [formControlName]="field.key">
+    </mat-form-field>
+
+   
+    <mat-form-field *ngSwitchCase="'password'" class="inputField" appearance="outline">
+      <mat-label>{{ field.label }}</mat-label>
+      <input matInput type="password" [formControlName]="field.key">
+    </mat-form-field>
+
+    
+    <mat-form-field *ngSwitchCase="'number'" class="inputField" appearance="outline">
+      <mat-label>{{ field.label }}</mat-label>
+      <input matInput type="number"
+             [formControlName]="field.key"
+             [attr.min]="field.min ?? null"
+             [attr.max]="field.max ?? null">
+    </mat-form-field> 
+
+
+<mat-form-field *ngSwitchCase="'date'" class="inputField" appearance="outline">
+  <mat-label>{{field.label}}</mat-label>
+  <input matInput [matDatepicker]="picker" [formControlName]="field.key" 
+  [min]="field.datePicker?.minDate" [max]="field.datePicker?.maxDate" >
+  <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+  <mat-datepicker #picker  [startView]="field.datePicker?.startView ?? 'month'"> </mat-datepicker>
+</mat-form-field>
+
+
+   
+
+    <!-- CHECKBOX (NO mat-form-field!) -->
+    <div *ngSwitchCase="'checkbox'" class="checkbox-field">
+      <label>
+        <input type="checkbox" [formControlName]="field.key">
+        {{ field.label }}
+      </label>
+    </div>
+ 
+<div
+  *ngSwitchCase="'select'"
+  class="floating-select"
+  [class.has-value]="form.get(field.key)?.value"
+>
+
+  <ng-select
+    [items]="field.option?.options || []"
+    [bindLabel]="field.option?.bindLebal || ''"
+    [bindValue]="field.option?.bindValue || ''"
+    [multiple]="field.option?.multiple || false"
+    [searchable]="field.option?.searchable || false"
+    [placeholder]="''"
+    [formControlName]="field.key"
+    (change)="getReletedFields(field.key)"
+  >
+  </ng-select>
+
+  <label>{{ field.label }}</label>
+
+</div>
+
+   <div *ngIf="isInvalid(field.key)" class="invalidField">
+      <p>{{ getInvalidMessage(field) }}</p>
+    </div>
+  </div>
+  </div>
+
+
+
+
+
+ 
+ </form>

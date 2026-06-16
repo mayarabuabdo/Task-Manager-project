@@ -1,0 +1,16 @@
+<div class="formCard">
+  <app-shared-form
+    [fields]="form"
+    [formTitle]="'New Task'"
+    [initialData]="taskInfoEdit"
+    (valueChanged)="fromValueChange($event)"
+  >
+  </app-shared-form>
+
+<button type="button"
+        (click)="onSubmit()"
+        class="submitButton"
+        [disabled]="formGroup?.invalid">
+    {{ isEdit ? 'Update' : 'Save' }}
+  </button>
+</div>

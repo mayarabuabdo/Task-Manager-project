@@ -1,0 +1,1 @@
+export type ControllerMethods='get' | 'getById' | 'create' | 'delete' | 'update'

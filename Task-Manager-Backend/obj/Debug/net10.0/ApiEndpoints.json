@@ -1,0 +1,102 @@
+[
+  {
+    "ContainingType": "Task_Manager.Controllers.PriortyController",
+    "Method": "Get",
+    "RelativePath": "api/Priorty/get",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Task_Manager.Controllers.StatusController",
+    "Method": "Get",
+    "RelativePath": "api/Status/get",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Task_Manager.Controllers.TaskController",
+    "Method": "create",
+    "RelativePath": "api/Task/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "task",
+        "Type": "Task_Manager.DTO.Task.TaskCreate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Task_Manager.Controllers.TaskController",
+    "Method": "delete",
+    "RelativePath": "api/Task/delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "taskId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Task_Manager.Controllers.TaskController",
+    "Method": "get",
+    "RelativePath": "api/Task/get",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "task",
+        "Type": "Task_Manager.DTO.Task.TaskQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Task_Manager.Controllers.TaskController",
+    "Method": "getById",
+    "RelativePath": "api/Task/getById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "taskId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Task_Manager.Controllers.TaskController",
+    "Method": "update",
+    "RelativePath": "api/Task/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "task",
+        "Type": "Task_Manager.DTO.Task.TaskCreate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

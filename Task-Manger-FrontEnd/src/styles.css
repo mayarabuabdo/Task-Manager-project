@@ -1,0 +1,259 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+/* Remove Angular Material's reserved bottom space */
+.inputField .mat-mdc-form-field-subscript-wrapper {
+  display: none !important;
+}
+
+.inputField {
+  min-width: 275px !important;
+  width: 100%;
+  margin-bottom: 0 !important;
+}
+
+.invalidField {
+  color: rgb(255, 28, 28);
+  font-size: 14px;
+  margin-top: 2px;
+  margin-left: 25px;
+  margin-bottom: 8px;
+}
+
+.mat-mdc-form-field.mat-focused .mdc-notched-outline {
+  border-color: blue !important;
+}
+
+.mat-mdc-form-field.mat-focused .mat-mdc-floating-label {
+  color: blue !important;
+  font-size: 18px !important;
+}
+
+
+.inputField .mdc-notched-outline__leading {
+  border-radius: 14px 0 0 14px !important;
+  width: 14px !important;
+  min-width: 14px !important;
+  border-right: none !important;
+}
+
+.inputField .mdc-notched-outline__notch {
+  border-left: none !important;
+  border-right: none !important;
+}
+
+.inputField .mdc-notched-outline__trailing {
+  border-radius: 0 14px 14px 0 !important;
+}
+
+
+.inputField .mdc-notched-outline__leading,
+.inputField .mdc-notched-outline__notch,
+.inputField .mdc-notched-outline__trailing {
+  border-color: #d0d7e2 !important;
+  border-width: 1.5px !important;
+}
+
+.inputField.mat-focused .mdc-notched-outline__leading,
+.inputField.mat-focused .mdc-notched-outline__notch,
+.inputField.mat-focused .mdc-notched-outline__trailing {
+  border-color: #1976d2 !important;
+  border-width: 2px !important;
+}
+
+
+.inputField:hover .mdc-notched-outline__leading,
+.inputField:hover .mdc-notched-outline__notch,
+.inputField:hover .mdc-notched-outline__trailing {
+  border-color: #5c9ded !important;
+}
+
+.inputField .mat-mdc-input-element {
+  padding: 0px 20px;
+}
+
+
+
+.floating-select {
+  position: relative;
+  margin-bottom: 0;
+  min-width: 250px !important;
+  width: 100%;
+  
+}
+
+.inputField,
+.floating-select {
+  min-width: 250px;
+  flex: 1 1 250px;
+}
+
+.verticalForm .inputField,
+.verticalForm .floating-select {
+  width: 100%;
+  flex: 1 1 100%;
+}
+
+.floating-select .ng-select,
+.floating-select .ng-select-container {
+  width: 100% !important;
+}
+
+.floating-select label {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  padding: 0 4px;
+  transition: top 0.2s ease, font-size 0.2s ease, color 0.2s ease;
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 16px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.floating-select.focused label,
+.floating-select.has-value label {
+  top: 0px;
+  transform: translateY(-50%);
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+/* Blue label on focus */
+.floating-select.focused label {
+  color: #1976d2;
+}
+
+/* ng-select container */
+.floating-select .ng-select .ng-select-container {
+  height: 55px;
+  border-radius: 14px;
+  border: 1.5px solid #d0d7e2;
+  box-shadow: none !important;
+  transition: border-color 0.2s ease;
+}
+
+/* Hover */
+.floating-select:hover .ng-select:not(.ng-select-focused) .ng-select-container {
+  border-color: #5c9ded;
+}
+
+/* Focus */
+.floating-select .ng-select.ng-select-focused .ng-select-container {
+  border-color: #1976d2 !important;
+  border-width: 2px !important;
+  box-shadow: none !important;
+}
+
+/* Remove default ng-select focus outline */
+.floating-select .ng-select-container:focus-within {
+  outline: none;
+}
+
+/* Value container padding */
+.floating-select .ng-select .ng-select-container .ng-value-container {
+  padding-left: 20px;
+}
+
+/* Hide default ng-select border on focus since we handle it */
+.floating-select .ng-select.ng-select-focused .ng-select-container {
+  outline: none !important;
+}
+
+/*datePicker*/
+.mat-datepicker-content-container
+ {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 15px;
+     box-shadow: 4px 6px 15px rgba(0, 0, 0, 0.2);
+}
+.mat-calendar-header {
+    background: #4280cc;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    color: white;
+}
+.mat-calendar-body-cell:hover {
+  background: rgba(66, 128, 204, 0.12);
+  transform: scale(1.05);
+  border-radius: 50%;
+}
+
+.mat-calendar-body-selected {
+  background: #4280cc !important;
+  color: #fff !important;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(66, 128, 204, 0.35);
+}
+
+.mat-calendar-body-today:not(.mat-calendar-body-selected) {
+  border: 1px solid #4280cc;
+  color: #4280cc;
+  border-radius: 0px;
+}
+.mat-calendar-table-header tr th {
+  position: relative;
+  font-size: 15px;
+  font-family: fangsong;
+}
+
+.mat-calendar-table-header tr th::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: #ccc;
+}
+
+.horizontalForm{
+display: flex;
+flex-wrap: wrap;
+gap: 30px;
+margin: 15px;
+}
+
+.verticalForm{
+  display: flex;
+flex-direction: column;
+gap: 20px;
+padding: 20px 10px;
+}
+
+.formTitleClass{
+  background-color: #5894dd;
+   border-radius: 15px;
+  width: 100%;
+  color: white;
+  padding: 10px 20px;
+   margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.formCard{
+  border-radius: 15px;
+  padding: 15px;
+box-shadow: 0 4px 10px rgba(66, 128, 204, 0.35);
+border: 1px solid white;
+margin: 10px;
+ display: flex;
+ flex-direction: column;
+}
+
+.submitButton{
+  background-color: #1976d2;
+  color: white;
+ padding: 10px 20px;
+ border: none;
+ border-radius: 25px;
+align-self: flex-end; 
+}

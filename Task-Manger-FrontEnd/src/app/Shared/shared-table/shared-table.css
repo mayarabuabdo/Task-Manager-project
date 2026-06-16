@@ -1,0 +1,203 @@
+.tableCard {
+  margin: 16px;
+  padding: 12px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid #e8ebf5;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06), 0 2px 6px rgba(15, 23, 42, 0.03);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.tableWrapper {
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 450px;        
+  width: 100%;
+  display: block;
+  -webkit-overflow-scrolling: touch;
+}
+
+table {
+  width: 100%;
+  min-width: 100%;
+  border-collapse: collapse;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.mat-mdc-header-row {
+  background: #7c83ff;
+}
+
+.mat-mdc-header-cell {
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  padding: 16px 14px;
+  border-bottom: none;
+}
+
+.mat-mdc-cell {
+  padding: 14px;
+  font-size: 13px;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.mat-mdc-row:nth-child(even) {
+  background: #fafbff;
+}
+
+.mat-mdc-row:hover {
+  background: #f4f7ff;
+}
+
+.actionButton {
+  width: 34px;
+  height: 34px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 12px;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 2px;
+  transition: all 0.2s ease;
+}
+
+.actionButton:hover {
+  background: rgba(95, 104, 233, 0.12);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(95, 104, 233, 0.18);
+}
+
+.table-divider {
+  border: none;
+  height: 1px;
+  background: #e8ebf5;
+  margin: 0;
+}
+
+::ng-deep .mat-mdc-paginator {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 10px 0 0 0 !important;
+}
+
+::ng-deep .mat-mdc-paginator-container {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 16px;
+  padding: 10px 0 !important;
+  flex-wrap: wrap;
+}
+
+::ng-deep .mat-mdc-paginator-page-size {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+::ng-deep .mat-mdc-select,
+::ng-deep .mat-mdc-text-field-wrapper,
+::ng-deep .mdc-text-field {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  min-width: 60px;
+}
+
+::ng-deep .mat-mdc-select-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #334155;
+  gap: 4px;
+}
+
+::ng-deep .mat-mdc-paginator-range-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+  margin: 0 !important;
+}
+
+::ng-deep .mat-mdc-paginator-range-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+::ng-deep .mat-mdc-paginator-range-actions button + button {
+  margin-left: 6px !important;
+}
+
+::ng-deep .mat-mdc-paginator-navigation-first,
+::ng-deep .mat-mdc-paginator-navigation-previous,
+::ng-deep .mat-mdc-paginator-navigation-next,
+::ng-deep .mat-mdc-paginator-navigation-last {
+  width: 42px !important;
+  height: 42px !important;
+  min-width: 42px !important;
+  min-height: 42px !important;
+  border-radius: 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #475569 !important;
+  transition: all 0.2s ease;
+  margin: 0 !important;
+}
+
+::ng-deep .mat-mdc-paginator-navigation-first:hover,
+::ng-deep .mat-mdc-paginator-navigation-previous:hover,
+::ng-deep .mat-mdc-paginator-navigation-next:hover,
+::ng-deep .mat-mdc-paginator-navigation-last:hover {
+  background: linear-gradient(135deg, #7c83ff, #5f68e9) !important;
+  color: #fff !important;
+  border-color: transparent !important;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(95, 104, 233, 0.25);
+}
+
+::ng-deep .mat-mdc-paginator-navigation-first:disabled,
+::ng-deep .mat-mdc-paginator-navigation-previous:disabled,
+::ng-deep .mat-mdc-paginator-navigation-next:disabled,
+::ng-deep .mat-mdc-paginator-navigation-last:disabled {
+  opacity: 0.35;
+  background: #f8fafc !important;
+  color: #94a3b8 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+@media (max-width: 768px) {
+  .tableWrapper {
+    overflow-x: auto !important;
+    display: block;
+  }
+
+  table {
+    min-width: 700px;
+  }
+
+  ::ng-deep .mat-mdc-paginator-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

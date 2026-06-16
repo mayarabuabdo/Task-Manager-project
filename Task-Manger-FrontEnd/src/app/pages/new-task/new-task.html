@@ -1,0 +1,39 @@
+
+ <p class="bg-primary text-white p-2">new task</p>
+<div class=" py-5  row justify-content-center">
+    <div class="col-5">
+        <form [formGroup]="form">
+     <input type="text" class="w-100 my-3"  formControlName="title" placeholder="enter title">
+    <input type="text" class="w-100 mb-3" formControlName="description" placeholder="description" >
+    <ng-select
+    [items]="status"
+    bindLabel="name"
+    bindValue="id"
+    formControlName="statusId"
+    placeholder="select status"
+    class="mb-3"
+    >
+    </ng-select>
+
+ <ng-select
+    [items]="priority"
+    bindLabel="name"
+    bindValue="id"
+    formControlName="priorityId"
+    placeholder="select priority"
+    class="mb-3"
+    >
+    </ng-select>
+    <input type="datetime-local" formControlName="createdAt" class="mb-3 d-block w-100" >
+    <button (click)="onsubmit()" class="btn btn-primary">
+         {{ isEdit ? 'Update' : 'Save' }}
+    </button>
+        </form>
+    
+    </div>
+     
+</div>
+  
+
+   
+

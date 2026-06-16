@@ -1,0 +1,11 @@
+<app-shared-table [data]="data()" 
+            [columns]="columns" 
+            [showFirstLastButtons]="true"
+            [tableActions]="actions"
+            (pageChange)="onPageChaneg($event)"
+            (actionClick)="onActionClick($event)"
+            (sortColumn)="sortcolumn($event)"
+            [totalRecords]="totalRecords()"
+           >
+
+</app-shared-table>
